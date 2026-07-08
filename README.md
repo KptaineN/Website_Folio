@@ -1,23 +1,38 @@
 # Portfolio — KIEFER Noé
 
-Site vitrine statique HTML/CSS/JS prêt pour Netlify.
+Portfolio statique HTML/CSS/JS prêt pour Netlify.
 
-## Fichiers
+## Contenu
 
 - `index.html` : structure de la page
-- `style.css` : design menu de jeu vidéo sobre et professionnel
-- `script.js` : switch français / anglais et menu actif
+- `style.css` : design RPG / AAA sobre / rétro cyber
+- `script.js` : switch FR/EN + navigation active
+- `netlify.toml` : configuration de déploiement Netlify
 
-## Déploiement sur Netlify
+## Déploiement Netlify
 
-1. Mets ces fichiers dans un dépôt GitHub.
-2. Connecte le dépôt à Netlify.
-3. Build command : laisse vide.
-4. Publish directory : `.`
-5. Déploie.
+1. Créer un dépôt GitHub.
+2. Ajouter ces fichiers à la racine.
+3. Aller sur Netlify → Add new site → Import an existing project.
+4. Choisir le dépôt.
+5. Laisser le build command vide.
+6. Publish directory : `.`
 
-## Modification rapide
+## Modifier les infos
 
-- Pour changer le texte français/anglais : modifie les objets `translations` dans `script.js`.
-- Pour changer les liens GitHub : modifie les liens dans les cartes projets de `index.html`.
-- Pour changer les couleurs : modifie les variables CSS au début de `style.css`.
+Les textes FR/EN principaux sont dans `script.js`.
+Les liens des projets sont dans `index.html`.
+Les couleurs principales sont dans `style.css`, au début du fichier dans `:root`.
+
+## Palette actuelle
+
+- Fond : noir / bleu nuit
+- Accent principal : cyan
+- Accent secondaire : doré
+- Accent UI : violet
+
+## Notes
+
+- `ft_printf` et `get_next_line` sont indiqués comme intégrés dans `Libft`.
+- Le site n'utilise aucun framework.
+- Il est responsive et compatible mobile.

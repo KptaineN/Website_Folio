@@ -5,221 +5,238 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Portfolio de KIEFER Noé, développeur junior en formation à l'école 42 de Belval." />
   <title>KIEFER Noé — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <div class="noise" aria-hidden="true"></div>
-  <div class="scanline" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
 
   <header class="topbar">
     <a class="brand" href="#home" aria-label="Retour à l'accueil">
-      <span class="brand-mark">NK</span>
-      <span>KIEFER Noé</span>
+      <span class="brand-mark">NØ</span>
+      <span class="brand-text">KIEFER NOÉ</span>
     </a>
 
-    <div class="topbar-actions">
-      <span class="status-dot" aria-hidden="true"></span>
-      <span class="status" data-i18n="status">Disponible pour projets, stages et opportunités</span>
-      <button class="lang-switch" type="button" aria-label="Switch language">
-        <span class="lang-current">FR</span>
-        <span class="lang-separator">/</span>
-        <span class="lang-next">EN</span>
-      </button>
+    <div class="top-actions" aria-label="Actions rapides">
+      <div class="language-switch" aria-label="Changer de langue">
+        <button class="lang-btn is-active" type="button" data-lang="fr">FR</button>
+        <button class="lang-btn" type="button" data-lang="en">EN</button>
+      </div>
+      <a class="github-link" href="https://github.com/KptaineN/42_Cursus" target="_blank" rel="noopener">42_Cursus</a>
     </div>
   </header>
 
-  <main class="shell">
-    <aside class="game-menu" aria-label="Menu principal">
-      <div class="menu-card">
-        <p class="eyebrow" data-i18n="menuLabel">Menu principal</p>
-        <h1>KIEFER Noé</h1>
-        <p class="role" data-i18n="menuRole">Développeur Junior · 42 Belval</p>
+  <main class="shell" id="home">
+    <aside class="game-card hero-panel" aria-label="Profil résumé">
+      <div class="panel-header">
+        <span class="panel-dot"></span>
+        <span data-i18n="systemStatus">PLAYER PROFILE</span>
+      </div>
 
-        <nav class="menu-links">
-          <a href="#home" class="menu-link active" data-target="home"><span>01</span><strong data-i18n="navHome">Start</strong></a>
-          <a href="#about" class="menu-link" data-target="about"><span>02</span><strong data-i18n="navAbout">À propos</strong></a>
-          <a href="#cursus" class="menu-link" data-target="cursus"><span>03</span><strong data-i18n="navCursus">Cursus 42</strong></a>
-          <a href="#projects" class="menu-link" data-target="projects"><span>04</span><strong data-i18n="navProjects">Projets</strong></a>
-          <a href="#skills" class="menu-link" data-target="skills"><span>05</span><strong data-i18n="navSkills">Compétences</strong></a>
-          <a href="#contact" class="menu-link" data-target="contact"><span>06</span><strong data-i18n="navContact">Contact</strong></a>
-        </nav>
+      <div class="identity-block">
+        <p class="eyebrow" data-i18n="eyebrow">42 Belval // Junior Developer</p>
+        <h1>KIEFER<br>Noé</h1>
+        <p class="hero-subtitle" data-i18n="heroSubtitle">
+          Développeur junior en formation à l'école 42 de Belval, orienté systèmes, réseau, Unix, Docker et web.
+        </p>
+      </div>
 
-        <div class="player-card">
-          <p data-i18n="playerLocation">Metz / Luxembourg</p>
-          <p data-i18n="playerMode">Mode : peer-learning</p>
+      <div class="avatar-frame" aria-hidden="true">
+        <div class="avatar-core">
+          <span>42</span>
         </div>
       </div>
+
+      <div class="status-grid" aria-label="Informations principales">
+        <div>
+          <span class="stat-label" data-i18n="zoneLabel">Zone</span>
+          <strong>Metz / Luxembourg</strong>
+        </div>
+        <div>
+          <span class="stat-label" data-i18n="classLabel">Classe</span>
+          <strong data-i18n="classValue">Développeur junior</strong>
+        </div>
+        <div>
+          <span class="stat-label" data-i18n="buildLabel">Build</span>
+          <strong>System / Network</strong>
+        </div>
+      </div>
+
+      <nav class="game-menu" aria-label="Navigation principale">
+        <a class="menu-item is-active" href="#profile"><span>01</span><strong data-i18n="navProfile">Profil</strong></a>
+        <a class="menu-item" href="#cursus"><span>02</span><strong data-i18n="navCursus">Cursus 42</strong></a>
+        <a class="menu-item" href="#missions"><span>03</span><strong data-i18n="navMissions">Missions</strong></a>
+        <a class="menu-item" href="#skills"><span>04</span><strong data-i18n="navSkills">Skill tree</strong></a>
+        <a class="menu-item" href="#contact"><span>05</span><strong data-i18n="navContact">Contact</strong></a>
+      </nav>
     </aside>
 
-    <section class="content-panel">
-      <section id="home" class="screen hero-section">
-        <div class="screen-header">
-          <p class="eyebrow" data-i18n="heroEyebrow">Portfolio // interface développeur</p>
-          <p class="screen-number">01</p>
-        </div>
-
-        <div class="hero-grid">
-          <div>
-            <h2 data-i18n="heroTitle">Qui suis-je ?</h2>
-            <p class="hero-text" data-i18n="heroText">
-              Développeur Junior en formation à l'école 42 de Belval, je réalise des projets systèmes, réseau et web de façon rigoureuse et orientée vers une compréhension technique fine.
-            </p>
-            <div class="hero-actions">
-              <a class="button primary" href="#projects" data-i18n="ctaProjects">Voir les projets</a>
-              <a class="button secondary" href="https://github.com/KptaineN/42_Cursus" target="_blank" rel="noopener noreferrer" data-i18n="ctaGithub">Ouvrir GitHub</a>
-            </div>
-          </div>
-
-          <div class="hud-card" aria-label="Profil rapide">
-            <div class="hud-line"><span data-i18n="hudName">Nom</span><strong>KIEFER Noé</strong></div>
-            <div class="hud-line"><span data-i18n="hudSchool">École</span><strong>42 Belval</strong></div>
-            <div class="hud-line"><span data-i18n="hudArea">Zone</span><strong>Metz / Luxembourg</strong></div>
-            <div class="hud-line"><span data-i18n="hudFocus">Focus</span><strong>C · C++ · Unix · Réseau</strong></div>
-          </div>
-        </div>
-      </section>
-
-      <section id="about" class="screen">
-        <div class="screen-header">
-          <p class="eyebrow" data-i18n="aboutEyebrow">Profil joueur</p>
-          <p class="screen-number">02</p>
-        </div>
-        <h2 data-i18n="aboutTitle">À propos</h2>
-        <p class="lead" data-i18n="aboutLead">
+    <section class="content-zone">
+      <section class="intro-card game-card section-panel" id="profile">
+        <div class="section-kicker">01 // <span data-i18n="navProfile">Profil</span></div>
+        <h2 data-i18n="profileTitle">Qui suis-je ?</h2>
+        <p class="lead" data-i18n="profileLead">
+          Développeur junior en formation à l'école 42 de Belval, je réalise des projets systèmes, réseau et web de façon rigoureuse et orientée vers une compréhension technique fine.
+        </p>
+        <p data-i18n="profileBody">
           Je développe mes compétences autour du C, du C++, d'Unix, de Docker et du réseau. J'aime comprendre ce qui se passe derrière les outils, construire des projets concrets et progresser par la pratique.
         </p>
-        <p data-i18n="aboutPeer">
-          Le modèle 42 m'a appris à travailler en peer-to-peer : expliquer mes choix, recevoir des retours, corriger le code des autres et améliorer mes propres solutions. Cette méthode renforce l'autonomie, la communication, l'entraide et la rigueur, des qualités directement utiles dans un environnement d'entreprise.
-        </p>
-        <div class="about-strip">
-          <span data-i18n="valueAutonomy">Autonomie</span>
-          <span data-i18n="valueRigor">Rigueur</span>
-          <span data-i18n="valueTeam">Travail d'équipe</span>
-          <span data-i18n="valueFeedback">Feedback</span>
+        <div class="rpg-note">
+          <span class="note-title" data-i18n="peerTitle">Peer-to-peer mindset</span>
+          <p data-i18n="peerBody">
+            Le cursus 42 m'a appris à travailler en autonomie, à défendre mes choix techniques, à recevoir du feedback et à progresser grâce à l'évaluation entre pairs. Ce fonctionnement développe aussi des compétences utiles en entreprise : communication, rigueur, entraide, documentation et capacité à apprendre rapidement.
+          </p>
         </div>
       </section>
 
-      <section id="cursus" class="screen">
-        <div class="screen-header">
-          <p class="eyebrow" data-i18n="cursusEyebrow">Progression</p>
-          <p class="screen-number">03</p>
-        </div>
-        <h2 data-i18n="cursusTitle">Cursus 42</h2>
+      <section class="game-card section-panel" id="cursus">
+        <div class="section-kicker">02 // <span data-i18n="navCursus">Cursus 42</span></div>
+        <h2 data-i18n="cursusTitle">Formation à 42 Belval</h2>
+        <p data-i18n="cursusBody">
+          Le cursus 42 repose sur une pédagogie par projets, sans cours magistraux, où l'apprentissage se fait par la recherche, l'expérimentation et l'évaluation entre pairs. Cette méthode m'amène à développer une vraie autonomie technique et une capacité à résoudre des problèmes concrets.
+        </p>
+
         <div class="timeline">
           <article class="timeline-item">
-            <span class="timeline-dot"></span>
+            <span class="timeline-marker"></span>
             <div>
-              <h3 data-i18n="timelineOneTitle">Apprentissage par projets</h3>
-              <p data-i18n="timelineOneText">Chaque notion est abordée par la pratique : lire un sujet, chercher, tester, comprendre les erreurs et itérer jusqu'à produire une solution solide.</p>
+              <h3 data-i18n="timelineFoundationTitle">Fondations C / Unix</h3>
+              <p data-i18n="timelineFoundationBody">Compréhension de la mémoire, des pointeurs, des fichiers, des processus et des bases système.</p>
             </div>
           </article>
           <article class="timeline-item">
-            <span class="timeline-dot"></span>
+            <span class="timeline-marker"></span>
             <div>
-              <h3 data-i18n="timelineTwoTitle">Corrections entre pairs</h3>
-              <p data-i18n="timelineTwoText">Les projets sont défendus, relus et questionnés par d'autres étudiants. Cette dynamique développe la clarté d'explication et l'esprit critique.</p>
+              <h3 data-i18n="timelineSystemTitle">Projets système et réseau</h3>
+              <p data-i18n="timelineSystemBody">Shell, pipes, sockets, serveur IRC, Docker et infrastructure multi-services.</p>
             </div>
           </article>
           <article class="timeline-item">
-            <span class="timeline-dot"></span>
+            <span class="timeline-marker"></span>
             <div>
-              <h3 data-i18n="timelineThreeTitle">Culture technique</h3>
-              <p data-i18n="timelineThreeText">Le cursus renforce les bases système, réseau, algorithmie, Unix, C/C++, Docker et la capacité à apprendre rapidement de nouveaux outils.</p>
+              <h3 data-i18n="timelineTeamTitle">Travail collaboratif</h3>
+              <p data-i18n="timelineTeamBody">Peer learning, revues de code, Git, communication technique et progression par feedback.</p>
             </div>
           </article>
         </div>
       </section>
 
-      <section id="projects" class="screen">
-        <div class="screen-header">
-          <p class="eyebrow" data-i18n="projectsEyebrow">Quest log</p>
-          <p class="screen-number">04</p>
-        </div>
-        <h2 data-i18n="projectsTitle">Projets principaux</h2>
-        <div class="project-grid">
-          <article class="project-card">
-            <div class="project-top"><h3>Libft</h3><a href="https://github.com/KptaineN/42_Cursus/tree/main/Common_Core/LIBFT-" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-            <p data-i18n="projectLibft">Bibliothèque C personnelle : reproduction de fonctions usuelles et création d'outils réutilisables.</p>
-            <span>C</span>
+      <section class="game-card section-panel" id="missions">
+        <div class="section-kicker">03 // <span data-i18n="navMissions">Missions</span></div>
+        <h2 data-i18n="missionsTitle">Projets 42</h2>
+        <p data-i18n="missionsBody">Une sélection de projets réalisés dans le cadre du cursus 42, présentés comme des missions techniques.</p>
+
+        <div class="mission-grid">
+          <article class="mission-card is-main">
+            <div class="mission-head">
+              <span class="mission-rank">MAIN</span>
+              <a href="https://github.com/KptaineN/42_Cursus/tree/main/Common_Core/LIBFT-" target="_blank" rel="noopener">Libft</a>
+            </div>
+            <p data-i18n="libftDesc">Bibliothèque C personnelle regroupant les bases réutilisables, avec ft_printf et get_next_line intégrés.</p>
           </article>
-          <article class="project-card">
-            <div class="project-top"><h3>get_next_line</h3><a href="https://github.com/KptaineN/42_Cursus" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-            <p data-i18n="projectGnl">Lecture ligne par ligne depuis un file descriptor, avec gestion de buffer et de mémoire.</p>
-            <span>C · File descriptor</span>
+
+          <article class="mission-card">
+            <div class="mission-head">
+              <span class="mission-rank">CORE</span>
+              <a href="https://github.com/KptaineN/42_Cursus/tree/main/Common_Core/pipeX" target="_blank" rel="noopener">pipex</a>
+            </div>
+            <p data-i18n="pipexDesc">Reproduction simplifiée des pipes Unix pour comprendre les processus, redirections et exécutions.</p>
           </article>
-          <article class="project-card">
-            <div class="project-top"><h3>pipex</h3><a href="https://github.com/KptaineN/42_Cursus/tree/main/Common_Core/pipeX" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-            <p data-i18n="projectPipex">Reproduction simplifiée des pipes Unix : processus, redirections, chemins et exécution.</p>
-            <span>C · Unix</span>
+
+          <article class="mission-card">
+            <div class="mission-head">
+              <span class="mission-rank">ALGO</span>
+              <a href="https://github.com/KptaineN/42_Cursus/tree/main/Common_Core/SWAP_PUSH_FLop" target="_blank" rel="noopener">push_swap</a>
+            </div>
+            <p data-i18n="pushDesc">Algorithmes de tri optimisés avec contraintes fortes sur le nombre d'opérations.</p>
           </article>
-          <article class="project-card">
-            <div class="project-top"><h3>push_swap</h3><a href="https://github.com/KptaineN/42_Cursus/tree/main/Common_Core/SWAP_PUSH_FLop" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-            <p data-i18n="projectPush">Algorithmes de tri optimisés sous contraintes, avec deux piles et un nombre limité d'actions.</p>
-            <span>C · Algorithmie</span>
+
+          <article class="mission-card">
+            <div class="mission-head">
+              <span class="mission-rank">GAME</span>
+              <a href="https://github.com/KptaineN/42_Cursus/tree/main/Common_Core/So_fcKING_LONG" target="_blank" rel="noopener">so_long</a>
+            </div>
+            <p data-i18n="solongDesc">Petit jeu 2D pour pratiquer la gestion d'événements, le rendu graphique et la logique de jeu.</p>
           </article>
-          <article class="project-card">
-            <div class="project-top"><h3>so_long</h3><a href="https://github.com/KptaineN/42_Cursus/tree/main/Common_Core/So_fcKING_LONG" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-            <p data-i18n="projectSolong">Petit jeu 2D : parsing de carte, déplacements, gestion d'événements et rendu graphique.</p>
-            <span>C · 2D</span>
+
+          <article class="mission-card is-main">
+            <div class="mission-head">
+              <span class="mission-rank">SHELL</span>
+              <a href="https://github.com/KptaineN/42_Cursus/tree/main/Common_Core/MINI_Sh3LL" target="_blank" rel="noopener">minishell</a>
+            </div>
+            <p data-i18n="miniDesc">Shell Unix simplifié : parsing, redirections, pipes, variables d'environnement et builtins.</p>
           </article>
-          <article class="project-card featured">
-            <div class="project-top"><h3>minishell</h3><a href="https://github.com/KptaineN/42_Cursus/tree/main/Common_Core/MINI_Sh3LL" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-            <p data-i18n="projectMinishell">Shell Unix simplifié : parsing, builtins, pipes, redirections, variables d'environnement et signaux.</p>
-            <span>C · Shell · Unix</span>
+
+          <article class="mission-card is-main">
+            <div class="mission-head">
+              <span class="mission-rank">OPS</span>
+              <a href="https://github.com/KptaineN/42_Cursus/tree/main/Common_Core/InCepTioN" target="_blank" rel="noopener">Inception</a>
+            </div>
+            <p data-i18n="inceptionDesc">Infrastructure Docker multi-services autour de WordPress, NGINX, MariaDB et services bonus.</p>
           </article>
-          <article class="project-card featured">
-            <div class="project-top"><h3>Inception</h3><a href="https://github.com/KptaineN/42_Cursus/tree/main/Common_Core/InCepTioN" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-            <p data-i18n="projectInception">Infrastructure Docker multi-services : NGINX, WordPress, MariaDB, volumes, réseau et sécurité.</p>
-            <span>Docker · Linux</span>
-          </article>
-          <article class="project-card featured">
-            <div class="project-top"><h3>ft_irc</h3><a href="https://github.com/KptaineN/42_Cursus/tree/main/Common_Core/Internet_Relay_Chat_Gooo" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-            <p data-i18n="projectIrc">Serveur IRC en C++98 : sockets, poll, clients multiples, commandes et logique réseau.</p>
-            <span>C++98 · Réseau</span>
+
+          <article class="mission-card is-main">
+            <div class="mission-head">
+              <span class="mission-rank">NET</span>
+              <a href="https://github.com/KptaineN/42_Cursus/tree/main/Common_Core/Internet_Relay_Chat_Gooo" target="_blank" rel="noopener">ft_irc</a>
+            </div>
+            <p data-i18n="ircDesc">Serveur IRC en C++98 : sockets, poll, clients multiples, parsing de commandes et canaux.</p>
           </article>
         </div>
       </section>
 
-      <section id="skills" class="screen">
-        <div class="screen-header">
-          <p class="eyebrow" data-i18n="skillsEyebrow">Inventaire</p>
-          <p class="screen-number">05</p>
-        </div>
+      <section class="game-card section-panel" id="skills">
+        <div class="section-kicker">04 // <span data-i18n="navSkills">Skill tree</span></div>
         <h2 data-i18n="skillsTitle">Compétences</h2>
-        <div class="skills-grid">
-          <span>C</span><span>C++</span><span>Unix / Linux</span><span>Shell</span><span>Docker</span><span>Docker Compose</span><span>Git / GitHub</span><span data-i18n="skillNetwork">Réseau</span><span>Sockets</span><span>HTML / CSS</span>
+        <p data-i18n="skillsBody">Un socle technique orienté bas niveau, système, conteneurisation et développement web simple.</p>
+
+        <div class="skill-tree" aria-label="Compétences techniques">
+          <span>C</span>
+          <span>C++</span>
+          <span>Unix / Linux</span>
+          <span>Shell</span>
+          <span>Docker</span>
+          <span>Docker Compose</span>
+          <span>Git / GitHub</span>
+          <span>Réseau</span>
+          <span>Sockets</span>
+          <span>HTML / CSS</span>
         </div>
-        <div class="soft-skills">
+
+        <div class="skill-panels">
           <article>
-            <h3 data-i18n="softOneTitle">Méthode</h3>
-            <p data-i18n="softOneText">Analyse du sujet, découpage du problème, tests progressifs et documentation des choix techniques.</p>
+            <h3 data-i18n="softTitle">Compétences professionnelles</h3>
+            <p data-i18n="softBody">Autonomie, recherche de solutions, communication technique, revue de code, organisation, rigueur et adaptation.</p>
           </article>
           <article>
-            <h3 data-i18n="softTwoTitle">Collaboration</h3>
-            <p data-i18n="softTwoText">Travail en peer-to-peer, revues de code, communication claire et capacité à recevoir des feedbacks.</p>
-          </article>
-          <article>
-            <h3 data-i18n="softThreeTitle">Entreprise</h3>
-            <p data-i18n="softThreeText">Fiabilité, autonomie, sens des responsabilités et volonté de produire un code compréhensible et maintenable.</p>
+            <h3 data-i18n="methodTitle">Méthode</h3>
+            <p data-i18n="methodBody">Comprendre avant d'utiliser, tester progressivement, documenter les choix et améliorer par itérations.</p>
           </article>
         </div>
       </section>
 
-      <section id="contact" class="screen contact-screen">
-        <div class="screen-header">
-          <p class="eyebrow" data-i18n="contactEyebrow">Connexion</p>
-          <p class="screen-number">06</p>
-        </div>
-        <h2 data-i18n="contactTitle">Contact</h2>
-        <p class="lead" data-i18n="contactLead">Pour échanger autour d'un projet, d'un stage ou d'une opportunité, vous pouvez me contacter directement.</p>
-        <div class="contact-grid">
-          <a href="mailto:noe.d.kiefer@gmail.com">noe.d.kiefer@gmail.com</a>
-          <a href="https://github.com/KptaineN" target="_blank" rel="noopener noreferrer">GitHub · KptaineN</a>
-          <a href="https://www.linkedin.com/in/no%C3%A9-kiefer-162487350/" target="_blank" rel="noopener noreferrer">LinkedIn · Noé Kiefer</a>
+      <section class="game-card section-panel" id="contact">
+        <div class="section-kicker">05 // <span data-i18n="navContact">Contact</span></div>
+        <h2 data-i18n="contactTitle">Démarrer une partie ?</h2>
+        <p data-i18n="contactBody">Disponible pour échanger autour d'une opportunité, d'un projet ou d'une collaboration.</p>
+
+        <div class="contact-actions">
+          <a class="action-btn primary" href="mailto:noe.d.kiefer@gmail.com">noe.d.kiefer@gmail.com</a>
+          <a class="action-btn" href="https://github.com/KptaineN" target="_blank" rel="noopener">GitHub</a>
+          <a class="action-btn" href="https://www.linkedin.com/in/no%C3%A9-kiefer-162487350/" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </section>
     </section>
   </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> KIEFER Noé</span>
+    <span data-i18n="footerText">Portfolio statique — prêt pour Netlify</span>
+  </footer>
 
   <script src="script.js"></script>
 </body>
